@@ -96,7 +96,7 @@
     }
   },
   "overrides": {
-    "@vercel/nft": "1.11.7"
+    "@vercel/nft": "1.11.12"
   },
   "packageManager": "pnpm@12.22.0"
 }
